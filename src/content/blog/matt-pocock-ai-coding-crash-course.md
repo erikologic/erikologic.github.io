@@ -246,8 +246,11 @@ Consider also that most harnesses load nested AGENTS.md files when operating in 
 
 ### MCPs
 
-From me...  
+_From me_...  
 MCPs have historically wasted a huge number of tokens: every MCP action interface is exposed through verbose JSON, with some MCP servers exposing dozens of actions!  
+Consider [Playwright's own CLI vs MCP comparison](https://github.com/microsoft/playwright-cli) makes the same tradeoff explicit, describing CLI workflows as a better fit for coding agents because they are more token-efficient.
+
+
 The situation is good enough at the time of writing to consider them: harnesses such as Claude Code and VS Code implement lazy-loading techniques, while OpenCode V2 solves the problem with namespaces.  
 
 ### Pruning
