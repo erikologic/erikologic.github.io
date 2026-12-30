@@ -6,17 +6,17 @@ pubDate: '2026-12-30T11:00:00Z'
 
 ## TLDR
 
-**I would optimise for preserving human agency, epistemic independence, curiosity and the capacity to redirect the system. I’d design the organisation so engineers have the desire and opportunity to exercise those capabilities.**
+Writing this article I learned would optimise for preserving human agency, epistemic independence, curiosity and the capacity to redirect the system. I’d also design the organisation so engineers have the desire and opportunity to exercise those capabilities.
 
 Every so often, ask yourself this question.
 > As our system becomes more capable, are we becoming more capable of understanding and directing it, or merely more capable of using it?
 
 - **A practice can spread without the understanding behind it.** I recognised telemetry patterns from `/observe-code` in a colleague’s PR. They couldn’t tell me how we’d use those lines in production.
-- **Successful automation can change what people check for themselves.** A friend saw reviewers scrutinise PRs less as the automated reviews got better. I used a pre-mortem to think through where that could lead and looked to medical screening for parallels.
-- **The work can shift upstream.** Ed spends more time asking why an agent produced bad code and improving the feedback that might catch it next time. That takes judgement of its own.
+- **Successful automation can change what people check for themselves.** A friend saw reviewers scrutinise PRs less as the automated reviews got better. I used a pre-mortem to think through where that could lead and looked to medical screening for parallels, though the results are not that obvious.
+- **The work can shift upstream.** Ed has delegated part of the product engineering process, investing more time asking why an agent produced bad code and improving the feedback that might catch it next time. That takes judgement of its own.
 - **Skill atrophy is not inherently bad.** The real problem is when engineers lose the ability to understand, evaluate or intervene in the consequences of something they have delegated.
 - **Avoid epistemic dependency.** The risk grows when we depend on the agent to tell us what counts as success.
-- **Design for curiosity.** The human contribution moves from solving problems towards questioning the problem space itself. Losing epistemic curiosity is potentially dangerous.
+- **Design for curiosity.** The human contribution moves from solving problems towards questioning the problem space itself. Losing epistemic curiosity is the real danger.
 - **Autonomy and human control are not opposites.** The desirable direction is increasing autonomy without decreasing human agency.
 - **Put hard gates around the things that determine what the agent can do and how we can observe and judge it.**
 - **Don't optimise away the interesting parts.** If every hour saved goes into closing more tickets, the team can ship more while having less time to understand why the same problems keep coming back.
@@ -33,7 +33,7 @@ I brought it up at our retro. Most of the team felt we were moving up a level of
 
 In the meantime, I added instructions to the skill so a debugging agent could use those telemetry patterns in production. In hindsight, maybe the team was right. Maybe only the agents writing and debugging the code and the people championing observability need to know those details.
 
-What stuck with me is that **when we adopt an agentic workflows, we’re also deciding which parts of engineering our team gets to practise every day.**
+What stuck with me is that **when we adopt an agentic workflows, we’re also deciding which parts of engineering our team gets to practise, and therefore skill-up, every day.**
 
 ## Abstracting away from review
 
@@ -44,7 +44,7 @@ So I found myself asking again...
 
 ## /review GenAI pre-mortem
 
-At some point, I was bored and decided to use this PR review story to see how good LLMs are at running pre-mortems.
+One afternoon I was bored, and so I decided to use this PR review story to see how good LLMs are at running pre-mortems.
 
 I sent the same prompt to five fresh agent sessions. I asked how a team’s behaviour might change in the weeks, months and years after introducing an agentic PR review system.
 
@@ -76,8 +76,8 @@ I felt nervous about this realisation and poked my agent a bit more.
 - **Technological uncertainty.** Can we reliably trust the system's output?
 - **Behavioural adaptation.** Does using the system progressively undermine our ability to determine whether its output is trustworthy?
 
-The medical screening examples illustrate both risks and suggest ways to mitigate them, especially the first.
-
+The medical screening examples illustrate both risks.  
+By observing technology advancement, I would de-prioritise the first one.  
 Though, the following hits particularly harder when the review agents are helping to build the agentic system itself:
 > We are designing systems that reduce the incentive to exercise precisely the competencies that make their safe delegation possible.
 
@@ -88,23 +88,23 @@ Though, the following hits particularly harder when the review agents are helpin
 
 What I find particularly interesting is how Ed’s work changed after they deliberately put ideas from Birgitta’s article into practice.
 
-It wasn’t clear to me whether they still use PRs. That got me wondering what would happen if we went “Extreme Agentic” and let the agent “cook” as much as possible. What would be left for humans to do?
+It wasn’t clear to me whether they still use PRs. That got me wondering what would happen if we went “Extreme Agentic” and let the agent *cook* as much as possible. What would be left for humans to do?
 
 
 ## Designing for curiosity
 
-I tried the same pre-mortem with `/grill-me`, [Matt Pocock’s skill](https://www.aihero.dev/skills-grill-me), which interviews you about a task before you start implementing it. It turned into a long chat about how agentic systems might evolve and how we could design them to shape behaviour. Here’s where I landed.
+I tried a similar pre-mortem exercise with `/grill-me`, [Matt Pocock’s skill](https://www.aihero.dev/skills-grill-me). It turned out and wide into a long chat about how agentic systems might evolve and how we could design them to shape behaviour. Here’s where I landed.
 
 
 ### Skill atrophy is not inherently bad
 
 We don't necessarily want engineers who can work without AI. **We want engineers who can steer and intervene in systems that run autonomously.**
 
-Losing a skill can be a perfectly reasonable consequence of moving up a level of abstraction. The problem is not that engineers stop doing something. The problem is when they lose the ability to understand, evaluate or intervene in the consequences of something they have delegated.
+Losing a skill can be a perfectly reasonable consequence of moving up a level of abstraction. Yesterday nobody was worrying of most engineers incapacity to code their own garbage collection. The problem is not that engineers stop doing something. The problem is when they lose the ability to understand, evaluate or intervene in the consequences of something they have delegated.
 
 ### The danger is epistemic dependency
 
-We can delegate writing code, and often some of the reasoning that goes into it. **The risk grows when we also depend on the agent to tell us whether the result works and what counts as success.** That’s a form of epistemic dependency. The system produces the evidence we use to judge it.
+We can delegate writing code, and often some of the reasoning that goes into it. **The risk grows when we also depend on the agent to tell us whether the result works and what counts as success.** That’s a form of epistemic dependency, the system producing the evidence we use to judge it.
 
 Imagine an agent that writes the code, designs the tests, interprets the results, and reports that everything is going well. It could do each of those things competently and still miss a problem its tests were never designed to catch. If the team comes to rely on that report, it can gradually lose the ability to discover those blind spots for itself.
 
@@ -112,7 +112,7 @@ This can happen without deception, malicious behaviour or even particularly sign
 
 **The capability worth preserving is the team’s ability to check what the system tells them against independent evidence and to question what it treats as success.**
 
-### Curiosity might be more important than passion and competence at execution
+### Curiosity might be more important than passion
 
 An engineer doesn't necessarily need to be passionate about every system they maintain. They can be professional, conscientious and perfectly competent without being emotionally invested in their work.
 
@@ -120,6 +120,12 @@ An engineer doesn't necessarily need to be passionate about every system they ma
 
 Imagine two engineers working with an autonomous agent. One checks that the tests passed and the ticket can be closed. The other also asks why the agent chose that approach, what surprised it, what the tests missed, and what evidence would change their mind.  
 Both engineers might ship equally well for years. Over time, though, they’re building different capabilities. One gets better at operating a system whose decisions grow harder to explain. The other builds an understanding they can draw on when the system behaves unexpectedly or needs to change.
+
+### Curiosity is not everything
+
+A genuinely curious engineer can lose control of a system that moves too fast, hides too much, or is so tightly coupled that any intervention risks breaking something else. 
+
+There is also a risk in trying to mandate curiosity. If you turn intellectual engagement into a compliance requirement, you might actively destroy intrinsic motivation. I would rather give people time, interesting problems, freedom to experiment, access to evidence and permission to challenge the system.
 
 ### Design for curiosity rather than compliance
 
@@ -133,24 +139,18 @@ The most valuable questions may be the ones the workflow was never designed to a
 
 As agents get better at solving the problems we hand them, engineers can spend more time deciding which problems are worth solving and changing the rules that keep generating the others. That depends on the team actually keeping some of the time automation frees up for investigation.
 
-### Curiosity is not everything
-
-A genuinely curious engineer can lose control of a system that moves too fast, hides too much, or is so tightly coupled that any intervention risks breaking something else. A team can maintain meaningful control through the way it works, even when individual engineers feel no particular passion for the systems they maintain.
-
-There is also a risk in trying to mandate curiosity. If you turn intellectual engagement into a compliance requirement, you might actively destroy intrinsic motivation. I would rather give people time, interesting problems, freedom to experiment, access to evidence and permission to challenge the system.
-
 ### Autonomy and human control are not opposites
 
 I wouldn't design the system to minimise AI autonomy. **I would design it to maximise AI autonomy while preserving meaningful human agency. The desirable direction is increasing autonomy without decreasing human agency.**
 
 An agent could pick up a ticket, plan the work, write and deploy the code, and investigate failures on its own.
 
-As that autonomy grows, what concerns me is whether engineers still retain the ability to form their own hypotheses about what’s happening, question what the system is optimising for, and spot problems its checks were never designed to catch. They also need the authority to change the rules or intervene when their understanding turns out to be wrong.
+As that autonomy grows, **what concerns me is whether engineers still retain the ability to form their own hypotheses about what’s happening, question what the system is optimising for, and spot problems its checks were never designed to catch.** They also need the authority to change the rules or intervene when their understanding turns out to be wrong.
 
 Human agency is not the number of human actions in a workflow.  
 A human clicking an approval button fifty times a day might have considerably less agency than someone who intervenes once a month but can meaningfully change how the entire system operates.
 
-Consider also decision fatigue. If an engineer is constantly asked to approve or reject the agent’s decisions, they may become less discerning over time. If they’re only asked to intervene when something seems off, they may be more likely to notice when it is.
+**Consider also decision fatigue.** If an engineer is constantly asked to approve or reject the agent’s decisions, they may become less discerning over time. If they’re only asked to intervene when something seems off, they may be more likely to notice when it is.
 
 ### The system that builds the system
 
@@ -161,11 +161,11 @@ We can think about the systems we build in terms of four layers.
 3. *Engineering system*. How did we build the software?
 4. *Governance*. How did we decide what to build, which constraints to set and what counted as success?
 
-Traditionally, engineers have spent most of their time at the second layer (though I prefer organisations that involve me in the first and last layers). Agentic engineering is shifting more of our attention to the third, where we design the workflows and tools that build the software. Over time, agents will likely automate parts of that layer as well. **The question is whether humans retain meaningful influence over the objectives, constraints and interpretation of outcomes across all these layers, and critically a connection to the first one that isn't entirely mediated by the others.**
+Traditionally, engineers have spent most of their time at the second layer (though I prefer organisations that involve me in the first and last layers too). Agentic engineering is shifting more of our attention to the third, where we design the workflows and tools that build the software. Over time, agents will likely automate parts of that layer as well. **The question is whether humans retain meaningful influence over the objectives, constraints and interpretation of outcomes across all these layers, and critically a connection to the first one that isn't entirely mediated by the others.**
 
 ### Where to put the boundaries?
 
-I’d put **hard gates around the things that determine what the agent can do and how we can observe and judge it**. The system can become increasingly autonomous inside its authorised operating envelope while the mechanisms that define, observe and constrain that envelope remain independently governable. Changes to its permissions, objectives or governing policies should require explicit authorisation. Changes to critical evals should get independent review, and consequential work should be verified independently of the system that produced it. Consequential actions should also leave evidence outside the agent’s control. Authorised people need a way to suspend execution, investigate what happened and recover independently of the system they’re trying to recover. Those controls give the team the means to act on what it discovers.
+I’d put **hard gates around the things that determine what the agent can do and how we can observe and judge it. The system can become increasingly autonomous inside its authorised operating envelope while the mechanisms that define, observe and constrain that envelope remain independently governable.** Changes to its permissions, objectives or governing policies should require explicit authorisation. Changes to critical evals should get independent review, and consequential work should be verified independently of the system that produced it. Consequential actions should also leave evidence outside the agent’s control. Authorised people need a way to suspend execution, investigate what happened and recover independently of the system they’re trying to recover. Those controls give the team the means to act on what it discovers.
 
 ### Optimising away the interesting parts
 

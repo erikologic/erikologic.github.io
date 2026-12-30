@@ -18,7 +18,7 @@ pubDate: '2026-12-30T10:00:00Z'
 
 Few weeks ago I opened LinkedIn, which I usually avoid because bad vibes. But every now and then something interesting pops up.  
 This time, an article from Gidi Meir Bravo-Rose about [sewages and LLMs](https://gidi.io/agentic-extreme-programming/2026/11/23/mind-the-plumbing/)... jokes apart the introductory parallelism is interesting and the rest of the article is a very good read.  
-> TLDR: LLMs are a great tool to optimise locally certain phases of the development pipeline, with the risk of putting pressure downstream in unforeseen ways. The solution is to build on top of strong foundations and don't overstress locally, but try to distribute the improvements equally along the whole system. Gidi proposes his framework to do so.
+> LLMs are a great tool to optimise locally certain phases of the development pipeline, with the risk of putting pressure downstream in unforeseen ways. The solution is to build on top of strong foundations and don't overstress locally, but try to distribute the improvements equally along the whole system. Gidi proposes his framework to do so.
 
 This is cool! It makes sense. Can the influence go both ways, though? Can we deliberately design an agentic workflow to help a team adopt a specific practice by making it easier to follow at the moment it matters?  
 That's what I asked Gidi in the comments, I promised to come up with a long form answer - then basically disappeared cause... life...
@@ -46,7 +46,8 @@ Since discovering Nick Tune's sociotechnical systems talks on YouTube, I underst
 How these dynamics between technical systems and human behaviours are even possible? How weird no?  
 Well, there are examples in our everyday life of "technical" elements that affect human behaviours.  
 It wasn't long ago that high street shop and bridges were implicitly designed to offer less-lucky humans some kind of shelter, until "homeless studs" became the norm:
-![Anti-homeless bolts on a doorstep in Marseille](../../assets/500px-Boulons_anti-sdf_sur_un_perron_(Marseille,_France).jpg).  
+
+![Anti-homeless bolts on a doorstep in Marseille](../../assets/500px-Boulons_anti-sdf_sur_un_perron_(Marseille,_France).jpg)\
 _By DC - Own work, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:Redirect/page/15887655)._  
 
 This is one of the most common example of Hostile Architecture, a very explicit form of Behavioural Architecture, an interdisciplinary approach that studies how design elements affects human decisions and ultimately the long term human dynamics associated with a particular environment.  
@@ -54,7 +55,6 @@ At a high level, Behavioural Architecture operates on the frictions (things that
 _Interesting to note that these interactions are dynamic [e.g. different crowd size reacts differently to the various architectural elements](https://www.oasys-software.com/case-study/crowd-modelling-for-the-brisbane-showgrounds-redevelopment/), designers do need to consider these dynamics - which ties back to the arguments from Gidi and Agentic Continuous Delivery._
 
 This methodology is not bound to the physical world. [Consultancy firms](https://engaginglab.com/en/blog/behavioral-architecture/) are pitching engineering organisational systems to influence human behaviour, rather than relying on training, motivation or cultural change alone.
-> TLDR:  
 > Behavioural architecture (in the context of an organisation) is the intentional design of organisational systems, processes, incentives and environments to influence people's behaviour.  
 > Engaginglab's proposition i.e. is that organisations already shape employee behaviour through processes, incentives, defaults and feedback mechanisms, but mostly unintentionally. These mechanisms can be systematically analysed to identify unintended behavioural consequences, and deliberately redesigned to produce desired behaviours.
 
@@ -75,7 +75,7 @@ And I was sooo wrong! Once merging meant deploying, people got a lot more carefu
 So what had happened?
 
 The team (humans) regularly interfaced with a system (the CI) to deliver their work, system which was initially implicitly designed to apply frictions to the desired behaviours (small PRs requiring more reviews and more perceived coordination, leading to questions like "why don't you just open a bigger PR with the whole feature in it?") and affordances to the undesired behaviours (long PRs with less perceived coordination but then stalling on pre-prod and developing a culture of manual testing in that env, leading to more usage of pre-prod for manual testing via manual deployments or locking the pipeline).  
-The leads called for an architectural reshape, putting frictions (automatic deployments adding failure anxieties leading to the reliance of more "shifting left" testing strategy) and affordances (small PRs faster to review and to land directly in prod, using increased reliance on feature flags and observability so that more features could be tested in parallel in different environments) in the right places, which ultimately led to the desired behaviours being adopted by the team in a matter of a few weeks (anxiety with the new system forcing people to experiment with the new approach _"while they could"_).  
+The leads called for an architectural reshape, putting frictions (automatic deployments adding failure anxieties leading to the reliance of more "shifting left" testing strategy) and affordances (small PRs faster to review and to land directly in prod, using increased reliance on feature flags and observability so that more features could be tested in parallel in different environments) in the right places, which ultimately led to the desired behaviours being adopted by the team in a matter of a few weeks (urging people to experiment with the new approach _"while they could"_).  
 
 I argued for an initial soft architectural reshape (training, etc), which probably would have been the equivalent of a wet floor sign at any McDonald during the 7PM rush :D.  
 The leads deployed the equivalent of "homeless studs" triggering a behavioural change basically overnight.
@@ -91,18 +91,17 @@ On Accelerate Chapter 3 they wrote:
 > Our research shows that Lean management, along with a set of other technical practices known collectively as continuous delivery (Humble and Farley 2010), do in fact impact culture.
 
 This graph roughly summarise their research:
-![Acceleate research graph showing Lean and CD contibutes to organisational cultural changes](../../assets/accelerate-research.png).
+
+![Acceleate research graph showing Lean and CD contibutes to organisational cultural changes](../../assets/accelerate-research.png)
 
 As we can see, technical practices (Lean and CD) have a direct impact on burnout and identity.  
 
 Honestly, what the book doesn't solve is the question of causality: do these practices improve culture, or do good culture teams adopt these practices?  
-Here, I heard contrasting feedbacks. My understanding is that there are no silver bullets, these practices need to be well understood to be applied in the right context, but the evidence I shared suggests me there are technical levers the leadership can pull to influence the organisation, the product, and the people.
+Here, I heard contrasting feedbacks. My understanding is that there are no silver bullets, these practices need to be well understood to be applied in the right context, but the evidence I shared suggests there are technical levers the leadership can pull to influence both the product and the people.
 
 ## Enter the agentic era
 
-At the start of this article, I have also presented evidence for good organisational processes improving the quality of the AI output.
-
-What I want to understand is if the opposite is true as well.  
+I started this article presenting evidence for good organisational processes improving the quality of the AI output, and asking if the opposite is true as well.  
 In the CI example above, a one-liner change in the a Github Actions yaml config triggered an organisational transformation.  
 Can harnesses engineering offer similar opportunities?
 Are there any frictions and affordances design elements in our agentic system so that the human behaviour can be improved for the good?  
@@ -140,9 +139,6 @@ That was easy.
 One question I have now is when we run `npx add skills ...` what are we doing?  
 Are we importing external processes? And is that a pragmatic choice, or the start of Secure Agentic Framework for Enterprises TM?
 
-BTW re-readying that post I feel highlighting this passage as well: 
-> "Skills are compressions of patterns, and a compression is only useful at the point in your practice where you’ve learned enough pattern recognition to know which compressions are yours".  
-
 ## Open plan offices and roundabouts
 
 Let's go back to Behavioural Architecture and look at another couple of examples...
@@ -171,15 +167,19 @@ So my answer is yes. **We can deliberately design agentic workflows to encourage
 
 Now, could we borrow a design from another team and reasonably expect a similar outcome? This is where I think the roundabout analogy gets interesting.
 
-Take `/grill-me`. My candidate for a reusable baseline is the practice of having someone challenge your assumptions while changing your mind is still cheap. Matt’s skill gives us a way to try that. We still have to figure out when it helps and when, as Peter found with Superpowers, it gets in the way.
+Take `/grill-me`. My candidate for a reusable baseline is the practice of having someone challenge your assumptions while changing your mind is still cheap. Matt’s skill gives us a way to try that. 
 
-If we triggered it when someone picked up a ticket, would we catch more assumptions before starting implementation? And a few weeks later, would we start asking each other those questions ourselves?
+But how can we tell when importing a skill helps and when it gets in the way?
+
+> "Skills are compressions of patterns, and a compression is only useful at the point in your practice where you’ve learned enough pattern recognition to know which compressions are yours".  
+
+I think this quote from that Peter's post holds a partial answer to it.  
+Alignment is a process that, implicitly or explicitly, we all have been going thorugh in recent years while developing with agents.  
+`/grill-me` surfaces that pattern.
 
 ## Abstracting away from observability
 
-I went back to my original question about `/observe-code`. I’d written the skill to help my teammates feel more confident about the code we run in production.
-
-Another colleague told me they’d never used it. We opened one of their recent PRs and there they were, a few lines of telemetry I recognised from the skill. They’d seen similar lines elsewhere in the repo and assumed the agent was just copying an existing pattern. I asked what we could do with those lines in production. They couldn’t tell me.
+Going back to my original question about `/observe-code`. I’d written the skill to help my teammates feel more confident about the code we run in production. So I asked around. Another colleague told me they’d never used it. We opened one of their recent PRs and there they were, a few lines of telemetry I recognised from the skill. They’d seen similar lines elsewhere in the repo and assumed the agent was just copying an existing pattern. I asked what we could do with those lines in production. They couldn’t tell me.
 
 I came off that call with mixed feelings. The observability pattern I wanted was spreading through the codebase. The understanding of how to use it hadn’t travelled with it.
 
