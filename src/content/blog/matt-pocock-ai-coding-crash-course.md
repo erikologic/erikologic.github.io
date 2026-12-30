@@ -1,7 +1,7 @@
 ---
 title: "Matt Pocock's AI Coding Crash Course: notes and takeaways"
 description: 'Notes from a decent introduction to AI coding'
-pubDate: 'Sep 09 2026'
+pubDate: '2026-09-09'
 heroImage: '../../assets/matt-pocock-ai-coding-crash-course.webp'
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Can a skill change the team?"
-description: 'Can we design agent skills to encourage good engineering habits? And which designs might work across teams?'
-pubDate: 'Dec 30 2026'
+description: 'Can we design agent skills to encourage good engineering habits?'
+pubDate: '2026-12-30T10:00:00Z'
 ---
 
 ## TLDR

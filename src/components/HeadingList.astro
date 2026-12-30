@@ -1,0 +1,44 @@
+---
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+	headings: MarkdownHeading[];
+}
+
+const { headings } = Astro.props;
+const items: { heading: MarkdownHeading; children: MarkdownHeading[] }[] = [];
+
+for (const heading of headings) {
+	const parent = items.at(-1);
+	if (parent && heading.depth > parent.heading.depth) {
+		parent.children.push(heading);
+	} else {
+		items.push({ heading, children: [] });
+	}
+}
+---
+
+<ul>
+	{items.map(({ heading, children }) => (
+		<li>
+			<a href={`#${encodeURIComponent(heading.slug)}`}>{heading.text}</a>
+			{children.length > 0 && <Astro.self headings={children} />}
+		</li>
+	))}
+</ul>
+
+<style>
+	ul {
+		margin: 0.3em 0;
+		padding-inline-start: 1.4em;
+	}
+	a {
+		color: var(--accent-dark);
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.12em;
+	}
+	a:hover,
+	a:focus-visible {
+		color: var(--accent);
+	}
+</style>

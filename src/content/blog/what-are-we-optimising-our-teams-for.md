@@ -1,7 +1,7 @@
 ---
 title: "What are we optimising our teams for?"
-description: 'What happens to our ability to investigate, challenge and redirect a system as we delegate more engineering work to agents?'
-pubDate: 'Dec 30 2026'
+description: 'What is happening to our team as we delegate more engineering work to agents?'
+pubDate: '2026-12-30T11:00:00Z'
 ---
 
 ## TLDR
