@@ -3,6 +3,7 @@ title: "What are we optimising our teams for?"
 description: 'The desirable direction is increasing AI autonomy without decreasing human agency and curiosity.'
 pubDate: '2026-12-30T11:00:00Z'
 heroImage: '../../assets/what-are-we-optimising-our-teams-for-cover.jpg'
+heroImageAlt: 'An engineer observes an automated electronics assembly line while colleagues inspect equipment and components at a QA bench.'
 ---
 
 ## TLDR

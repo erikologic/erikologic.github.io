@@ -3,4 +3,4 @@
 
 export const SITE_TITLE = "erikologic";
 export const SITE_DESCRIPTION =
-  "erikologic's personal site.";
+  "Enrico’s personal site and public learning record on software engineering, teams, and working with AI agents.";

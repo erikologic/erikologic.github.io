@@ -3,6 +3,7 @@ title: "Matt Pocock's AI Coding Crash Course: notes and takeaways"
 description: 'Notes from a decent introduction to AI coding'
 pubDate: '2026-09-09'
 heroImage: '../../assets/matt-pocock-ai-coding-crash-course.webp'
+heroImageAlt: 'AI Coding Crash Course cover with a laptop and a small robot on a desk.'
 ---
 
 I just completed this course, which, as things currently stand, I can truly recommend: <https://www.aihero.dev/workshops/ai-coding-crash-course>
