@@ -1,6 +1,6 @@
 ---
 title: "Can a skill change the team?"
-description: 'Can we design agent skills to encourage good engineering habits?'
+description: 'Yes! We can deliberately design agentic workflows to encourage a particular behaviour by making it easier at the point where it matters.'
 pubDate: '2026-12-30T10:00:00Z'
 heroImage: '../../assets/can-a-skill-change-the-team-cover.jpg'
 ---
