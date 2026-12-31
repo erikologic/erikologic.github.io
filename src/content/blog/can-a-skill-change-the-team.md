@@ -2,6 +2,7 @@
 title: "Can a skill change the team?"
 description: 'Can we design agent skills to encourage good engineering habits?'
 pubDate: '2026-12-30T10:00:00Z'
+heroImage: '../../assets/can-a-skill-change-the-team-cover.jpg'
 ---
 
 ## TLDR
@@ -9,8 +10,8 @@ pubDate: '2026-12-30T10:00:00Z'
 **Yes, a skill can change how a team works.** We can deliberately design agentic workflows to encourage a particular behaviour by making it easier at the point where it matters.
 
 - **Can the influence go both ways?** Gidi asks what happens downstream when AI speeds up coding. I wanted to know whether the workflows we build around agents could also change how the team works.
-- **Design shapes behaviour.** An open-plan office changes when people can talk. A deployment pipeline changes how much work it takes to ship a small PR.
-- **We already did this with CI.** On my previous team, automatic deployments took coordination out of shipping small PRs. Once the workflow changed, so did our habits.
+- **Design shapes behaviour.** Open-plan offices reduce people interactions. Roundabouts improve safety and flow. Software verticals affect coordination and emotions. Processes and incentives influence people and culture.
+- **We already did this with CI.** When every deployment had to be arranged by hand, we bundled changes into bigger PRs. Once merges deployed automatically, small PRs became easier to ship and our habits changed.
 - **Look for baselines worth borrowing.** `/grill-me` makes it easy to get your assumptions challenged before you start coding. Roundabouts offer a useful analogy for practices that can travel, provided you understand how they work and where they fit.
 - **See what actually spreads.** I recognised telemetry patterns from `/observe-code` in a colleague’s PR. They’d never used the skill and couldn’t tell me how we’d use those lines in production. Had my skill worked?
 
