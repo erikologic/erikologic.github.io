@@ -93,7 +93,7 @@ It wasn’t clear to me whether they still use PRs. That got me wondering what w
 
 ## Designing for curiosity
 
-I tried a similar pre-mortem exercise with `/grill-me`, [Matt Pocock’s skill](https://www.aihero.dev/skills-grill-me). It turned out and wide into a long chat about how agentic systems might evolve and how we could design them to shape behaviour. Here’s where I landed.
+I tried a similar pre-mortem with [`/grill-me`, Matt Pocock’s skill](https://www.aihero.dev/skills-grill-me). It turned into a long chat about how agentic systems might evolve and how we could design them to shape behaviour. Here’s where I landed.
 
 
 ### Skill atrophy is not inherently bad
@@ -178,6 +178,12 @@ The same gain could give engineers room to follow an anomaly, run an experiment,
 The same technological improvement can produce either future. The difference is organisational design and incentives. **If every efficiency gain is converted into more tickets, engineers might become less intellectually engaged despite having access to the most intellectually powerful tools they've ever had.** That's not necessarily a failure of AI. It's a failure of how the organisation allocates the capacity AI creates.
 
 ## My overall position
+
+There’s some irony in writing about epistemic independence while using GenAI to think through the future of GenAI-assisted engineering. The pre-mortems gave me plausible scenarios to think through. Whether those scenarios play out in practice is an open question.
+
+Also, I feel a different kind of ownership over these ideas. I don’t think I’d have arrived at them without GenAI, but AI-whispering is an art in its own right.
+
+In general, there is growing evidence that the industry is getting close to the moment where keeping human associated with a concrete task offers diminishing returns. While writing this article I started wondering what a post-HITL world would look like, how we should design organisations and systems for it and with what incentives.  
 
 I would not optimise for keeping humans in the loop, keeping engineers good at coding or minimising dependency on AI.
 
