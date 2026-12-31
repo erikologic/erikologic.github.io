@@ -1,6 +1,6 @@
 ---
 title: "What are we optimising our teams for?"
-description: 'What is happening to our team as we delegate more engineering work to agents?'
+description: 'An introspection into what is happening to our team as we delegate more engineering work to agents'
 pubDate: '2026-12-30T11:00:00Z'
 ---
 
